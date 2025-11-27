@@ -6,4 +6,3 @@ Feature: Men's Jackets on Warriors Shop
     And I find all Jackets from paginated pages
     Then I should store Jacket details to text file
     And Attach the file to report
-    
