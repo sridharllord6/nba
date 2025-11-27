@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Core Product Test Suite" thread-count="2" parallel="methods">
+    <test name="Jackets Test">
+        <parameter name="tags" value="@Jackets"/>
+        <classes>
+            <class name="runners.TestRunner"/>
+        </classes>
+    </test>
+    <test name="Videos Test">
+        <parameter name="tags" value="@Videos"/>
+        <classes>
+            <class name="runners.TestRunner"/>
+        </classes>
+    </test>
+</suite>

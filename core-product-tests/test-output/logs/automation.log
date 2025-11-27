@@ -1,0 +1,6 @@
+2025-11-27 22:42:31.331 [main] INFO  hooks.TestHooks - ========================================
+2025-11-27 22:42:31.343 [main] INFO  hooks.TestHooks - Starting scenario: Count video feeds by age
+2025-11-27 22:42:31.343 [main] INFO  hooks.TestHooks - ========================================
+2025-11-27 22:42:57.231 [main] INFO  hooks.TestHooks - Scenario PASSED: Count video feeds by age
+2025-11-27 22:42:57.730 [main] INFO  hooks.TestHooks - ========================================
+
